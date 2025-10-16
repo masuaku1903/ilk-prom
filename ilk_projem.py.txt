@@ -1,0 +1,1 @@
+print("Merhaba, b benim ilk Python projem!")
